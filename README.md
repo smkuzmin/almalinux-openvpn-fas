@@ -142,10 +142,10 @@
    - ссылку на конфиг-файл (**\*.ovpn**)
 2. Качаем по ссылке нужный клиент и устанавливаем его. Windows-клиент просто запускаем и пользуемся. Для остальных клиентов необходимо импортировать конфиг-файл.
 3. Каталоги и файлы:
-   - **/etc/openvpn/** - все настройки
-   - **/etc/openvpn/client/** - конфиг-файлы клентов и Windows-клиенты
-   - **/etc/openvpn/server/server.conf** - основной конфигурационный файл сервера
-   - **/etc/openvpn/openvpnuser.cfg** - настройки команды openvpnuser
+   - **/etc/openvpn/tun0/** - все настройки
+   - **/etc/openvpn/tun0/client/** - конфиг-файлы клентов и Windows-клиенты
+   - **/etc/openvpn/tun0/server.conf** - основной конфигурационный файл сервера
+   - **/etc/openvpn/tun0/openvpnuser.cfg** - настройки команды **openvpnuser**
 4. Справка по управлению пользователями:
      ```powershell
      openvpnuser -h
