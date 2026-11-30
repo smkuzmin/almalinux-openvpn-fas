@@ -166,3 +166,30 @@
      fasuser -h
      ```
 
+### Обновление AlmaLinux
+
+1. Бекапим настройки установленных компонентов:
+     ```powershell
+     fas-backup
+     openvpn-backup
+     wireguard-backup
+     amneziawg-backup
+     ```
+
+2. Заходим в меню и обновляем систему - жмем **System Upgrade**:
+     ```powershell
+     menu
+     ```
+3. После обновления перезагружаемся:
+     ```powershell
+     reboot
+     ```
+4. Заходим в меню и переустанавливаем уже установленные компонеты - выбираем их и жмем **Install selected**:
+     ```powershell
+     menu
+     ```
+3. После переустановки компонетов опять перезагружаемся:
+     ```powershell
+     reboot
+     ```
+
