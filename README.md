@@ -146,8 +146,9 @@
    - **/etc/openvpn/tun0/client/** - конфиг-файлы клентов и Windows-клиенты
    - **/etc/openvpn/tun0/server.conf** - основной конфигурационный файл сервера
    - **/etc/openvpn/tun0/openvpnuser.cfg** - настройки команды **openvpnuser**
-4. Справка по управлению пользователями:
+4. Справка по управлению серверами и пользователями:
      ```powershell
+     openvpnserver -h
      openvpnuser -h
      ```
 
