@@ -145,7 +145,6 @@
    - **/etc/openvpn/** - все настройки
    - **/etc/openvpn/client/** - конфиг-файлы клентов и Windows-клиенты
    - **/etc/openvpn/server/server.conf** - основной конфигурационный файл сервера
-   - **/etc/openvpn/openvpnuser.pwl** - список паролей, которые используются при создании новых пользователей, если пароль не был задан явно
    - **/etc/openvpn/openvpnuser.cfg** - настройки команды openvpnuser
 4. Справка по управлению пользователями:
      ```powershell
