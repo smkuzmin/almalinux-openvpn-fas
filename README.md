@@ -132,7 +132,19 @@
 
 ### Использование OpenVPN server
 
-1. Создаем нового пользователя:
+1. Создаем сервер, указывая его IP с маской сети, порт, протокол:
+     ```powershell
+     openvpnserver add 10.118.0.1/24 81 tcp
+     ```
+2. Включаем автозапуск сервера:
+     ```powershell
+     openvpnserver enable
+     ```
+3. Запускаем сервер:
+     ```powershell
+     openvpnserver start
+     ```  
+4. Создаем нового пользователя:
      ```powershell
      openvpnuser add user
      ```
@@ -140,13 +152,13 @@
    - ссылки на официальные [Android](https://play.google.com/store/apps/details?id=de.blinkt.openvpn)/[iOS](http://apps.apple.com/nl/app/openvpn-connect/id590379981)/[macOS](http://openvpn.net/downloads/openvpn-connect-v3-macos.dmg)-клиенты
    - ссылку на собственный [Windows-клиент](https://sites.google.com/site/smkuzmin/home/silent_install). Его преимущества: он для всех версий Windows, установка без вопросов, конфиг-файл уже внутри. Можно выбрать формат установщика: **EXE** - запускается сразу, или **ZIP** - нужно распаковать и запустить **install.bat**. В обоих случаях на время установки нужны права администратора.
    - ссылку на конфиг-файл (**\*.ovpn**)
-2. Качаем по ссылке нужный клиент и устанавливаем его. Windows-клиент просто запускаем и пользуемся. Для остальных клиентов необходимо импортировать конфиг-файл.
-3. Каталоги и файлы:
+5. Качаем по ссылке нужный клиент и устанавливаем его. Windows-клиент просто запускаем и пользуемся. Для остальных клиентов необходимо импортировать конфиг-файл.
+6. Каталоги и файлы:
    - **/etc/openvpn/tun0/** - все настройки
    - **/etc/openvpn/tun0/client/** - конфиг-файлы клентов и Windows-клиенты
    - **/etc/openvpn/tun0/server.conf** - основной конфигурационный файл сервера
    - **/etc/openvpn/tun0/openvpnuser.cfg** - настройки команды **openvpnuser**
-4. Справка по управлению серверами и пользователями:
+7. Справка по управлению серверами и пользователями:
      ```powershell
      openvpnserver -h
      openvpnuser -h
