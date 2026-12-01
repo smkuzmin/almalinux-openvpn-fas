@@ -105,31 +105,6 @@
    ~/almalinux10/tuning/MakeLinks
    ```
 
-### Настройка OpenVPN server (опционально)
-
-По умолчанию в VPN заворачивается весь трафик. Если нужно делать это выборочно, то приступаем к настройке:
-
-1. Открываем файл:
-     ```powershell
-     mcedit /etc/openvpn/server/server.conf
-     ```
-2. Находим и комментируем строку:
-     ```powershell
-     push "redirect-gateway"
-     ```
-3. Добавляем нужные сети, например сеть 10.0.0.0/8:
-     ```powershell
-     push "route 10.0.0.0 255.0.0.0"
-     ```
-4. Перезапускаем службу OpenVPN:
-     ```powershell
-     ovr  # systemctl restart openvpn-server@server
-     ```
-5. Проверяем статус службы:
-     ```powershell
-     ovs  # systemctl status openvpn-server@server
-     ```
-
 ### Использование OpenVPN server
 
 1. Создаем сервер, указывая его IP с маской сети, порт, протокол:
@@ -162,6 +137,31 @@
      ```powershell
      openvpnserver -h
      openvpnuser -h
+     ```
+
+### Настройка OpenVPN server (опционально)
+
+По умолчанию в VPN заворачивается весь трафик. Если нужно делать это выборочно, то приступаем к настройке:
+
+1. Открываем файл:
+     ```powershell
+     mcedit /etc/openvpn/server/server.conf
+     ```
+2. Находим и комментируем строку:
+     ```powershell
+     push "redirect-gateway"
+     ```
+3. Добавляем нужные сети, например сеть 10.0.0.0/8:
+     ```powershell
+     push "route 10.0.0.0 255.0.0.0"
+     ```
+4. Перезапускаем службу OpenVPN:
+     ```powershell
+     ovr  # systemctl restart openvpn-server@server
+     ```
+5. Проверяем статус службы:
+     ```powershell
+     ovs  # systemctl status openvpn-server@server
      ```
 
 ### Использование FAS
