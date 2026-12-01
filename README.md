@@ -145,7 +145,7 @@
 
 1. Открываем файл:
      ```powershell
-     mcedit /etc/openvpn/server/server.conf
+     mcedit /etc/openvpn/tun0/server.conf
      ```
 2. Находим и комментируем строку:
      ```powershell
@@ -157,11 +157,11 @@
      ```
 4. Перезапускаем службу OpenVPN:
      ```powershell
-     ovr  # systemctl restart openvpn-server@server
+     ovr  # systemctl restart openvpn-server@tun0
      ```
 5. Проверяем статус службы:
      ```powershell
-     ovs  # systemctl status openvpn-server@server
+     ovs  # systemctl status openvpn-server@tun0
      ```
 
 ### Использование FAS
