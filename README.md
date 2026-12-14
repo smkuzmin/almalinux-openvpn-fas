@@ -1,4 +1,4 @@
-![](almalinux10-go.png)
+![](almalinux10-menu.png)
 
 ## AlmaLinux: Установка сервера OpenVPN или FAS
 
